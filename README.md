@@ -56,14 +56,6 @@ I focus on translating ideas into functional software through structured problem
 | [Lecture AI](https://github.com/anikachaurasia/lecture-ai) | AI-powered lecture transcription and study assistant. |
 | [Hospital Management](https://github.com/anikachaurasia/hospital-management) | Hospital management project. |
 
-## Current Focus
-
-- Data Structures and Algorithms
-- Full-Stack Development
-- Software Engineering Fundamentals
-- AI Integration in Software Applications
-- Building and Documenting Real-World Projects
-
 ## Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/anika-chaurasia-19ab58293)
